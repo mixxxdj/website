@@ -7,7 +7,7 @@ status: draft
 #### Mixxx 2.6: A new stable version containing STEMS, Library upgrades and much more.
 
 We're excited to announce Mixxx 2.6!
-This release brings STEM-file support to Mixxx for the first time in a stable release version, along with a substantial set of library improvements, waveform enhancements and workflow refinements that will benefit every DJ, music lover and sound enthusiast, whether you're working with STEMS or not.
+This release finally brings STEM-file support to Mixxx, along with a substantial set of library improvements, waveform enhancements and workflow refinements that will benefit every DJ, music lover and sound enthusiast, whether you're working with STEMS or not.
 Let's go back in time for a moment:
 With [Antoine's newspost about Adding Stem mixing support to Mixxx](https://mixxx.org/news/2024-08-26-stem-mixing/) and when we announced Mixxx 2.6 Beta, about 18 months ago in [Mixxx 2.6 beta Released](https://mixxx.org/news/2025-05-11-mixxx-2_6_beta-released/), we demonstrated the use of STEMS with an example that made use of text.
 In that example we showed the use of 'Mute' and 'Effect', at that time we described the use of STEMS for a DJ as a game-changer.
@@ -23,17 +23,17 @@ The time between those newsposts could be easily described as a rollercoaster:
 
 We took the time to combine all requests, development and above all: have the STEM-engine profoundly tested, double tested, triple tested ...
 
-Therefore we are very proud to present our users the first 'Official Mixxx Release' containing our STEMS-functionality and we're especially proud to do so in our 25th year of existence.
+Therefore we are very proud to present our users the first 'Official Mixxx Release' containing our STEMS-functionality and we're especially proud to do so in our 25th year of existence 🎉 
 
 
 #### STEMS ??
 
 For those who need a small recap:
 STEM-containers contain the original track + the original track split into its individual components, typically drums, bass, "other" (melody, guitar) & vocals.
-Controls let you mute, solo, set the volume on individual 'STEMS' or apply effects to each 'STEM' independently.
+Controls let you mute, solo, set the volume on individual STEMS, or apply effects to each STEM independently.
 Drop the bass out while keeping vocals and drums running. Layer effects on just the melody. Deconstruct a track live in ways that simply weren't possible before.
 
-See the example used in the Beta release
+See the example used in the Beta release:
 
 @Video(https://www.youtube.com/watch?v=oEJuvVFSbnE)
 
@@ -43,8 +43,8 @@ In Mixxx 2.6, stem files load like any other track. Mixxx handles analysis autom
 - The engine has been extended to support multi-stream playback natively
 - The Rubberband stretcher engine (used for adapting the rate or key of the track) is extended with multithreaded processing keeping everything in sync.
 - Each deck now features controls for every stem in your track (mute, volume and quick effects).
-- The waveforms display stem information in an overlapping (all stems combined) or stacked mode (a mini waveform for each STEM separately)
-- Controller support for stems is growing too: a lot of Mixxx-user were keen on adding STEM-support to their favourite controllers. The new stem controls are also available for custom mapping through the controller preferences, so you can set up your own hardware "Your Way".
+- The waveforms display stem information in an overlapping (all stems combined) or stacked mode (a separate mini waveform for each STEM)
+- Controller support for stems is growing too: a lot of Mixxx users were keen on adding Stem support to their favourite controllers. The new stem controls are also available for custom mappings through the controller preferences, so you can set up your own hardware "Your Way".
 
 
 ////// I'll create (a) videos:  walkthrough demonstrating the controls & waveforms & different skins & Effects and Creative Mixing
@@ -56,10 +56,10 @@ The library got a lot of attention in this release:
 
 - Key color coding: the Key column can now be color-coded, with customizable palettes to match your workflow. If you've been using color as a visual aid for harmonic mixing, this makes it much easier.
 - Overview column: a new column shows a small waveform for each track, giving you a quick visual reference without loading anything.
-- Search filters: search has become much more powerful. You can now filter by BPM (including bpm:locked and bpm:const), by directory, and use field shortcuts like t|title, a|artist, cm|comment, or y|year. The not operator has also been fixed.
-- Library scanning: Scans now show a progress bar and a summary popup when complete (with an opt-out if you prefer the old behavior). You can also rescan the library on startup with the new --rescan-library command-line option.
+- Search filters: search has become much more powerful. You can now filter by locked or constant BPM (bpm:locked and bpm:const), by directory, and use field shortcuts like t|title, a|artist, cm|comment, or y|year. The NOT operator (e.g. ``-artist:""``) has also been fixed.
+- Library scanning: Scans now show a progress bar and a summary popup when complete (with an opt-out if you prefer the old behavior). You can also rescan the library on startup with the new ``--rescan-library`` command line option.
 - Directory drag-and-drop: you can now drag and drop directories directly into the library.
-- Playlist management: Playlists now support "Unlock all" and "Delete all unlocked" actions, making it easier to manage large collections.
+- Playlist management: the Playlist context menu now supports "Unlock all" and "Delete all unlocked", making it easier to manage large collections.
 - Column and display fixes: BPM and Bitrate column widths are restored properly, key text elides from the right, and the overview column has been refined across several iterations.
 
 
@@ -85,7 +85,7 @@ The waveform system received significant attention:
 - Hotcue improvements: you can now swap hotcues by dragging and dropping hotcue buttons in the skin. Hotcues can be ordered by position in the track. Dropping a hotcue or the main cue button onto the Play button latches play.
 - Auto-DJ: a new transition mode, "Skip Silence, Start with Xfader Centered," gives you more control over automatic mixing. There's also an option to recenter the crossfader when turning Auto-DJ off (default off), and a context menu action for enabling/disabling Auto-DJ.
 - Effects: the Compressor effect has an adjusted Makeup Time constant calculation, White Noise leveling and ramp logic have been improved, and QuickEffect crackling when switching has been fixed.
-- Preferences: controller preferences have been reorganized into tabs with extended device information. The Mixer preferences now show the "real" crossfader configuration. Sound Hardware preferences open with the specific I/O tab selected.
+- Preferences: controller preferences have been reorganized into tabs with extended device information. The Mixer preferences now show the "real" crossfader configuration applied by controller mappings. Sound Hardware preferences open with the specific I/O tab selected.
 
 
 #### Controller Backend
@@ -109,12 +109,12 @@ The waveform system received significant attention:
 
 
 
-As always, Mixxx is built by and for its community. This release represents countless hours of work from developers, designers, translators and testers around the world. Thank you to everyone for contributing, filing bug reports, testing builds.
+As always, Mixxx is built by and for its community. This release represents countless hours of work from developers, designers, translators and testers from all around the world. Thank you to everyone for contributing, filing bug reports, testing builds!
 We've got a lot of attention during the last year regarding our 25th Anniversary celebration: [get your Mixxx T-Shirts](https://shop.mixxx.org/).
 
 Download [Mixxx 2.6](https://mixxx.org/download/) and spread the word about our Magic Mixxx Tool.
 
-If you encounter any issues, please report them on our GitHub issue tracker, if you create something amazing with stems or just have a great mix to share: we'd love to hear (and see) about it.
+If you encounter any issues, please report them on our GitHub issue tracker. If you created something amazing with stems or just have a great mix to share: we'd love to hear (and see) about it.
 
 #### 2.6 Changelog
 
