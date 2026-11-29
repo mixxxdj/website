@@ -1,6 +1,6 @@
 title: "The Growing Community of Mixxx-based Projects"
 authors: Owen Williams
-tags: forks ai llm community ecosystem
+tags: forks, ai, llm, community, ecosystem
 comments: no
 date: 2026-11-09 00:00:00
 
