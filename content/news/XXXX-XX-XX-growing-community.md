@@ -2,7 +2,7 @@ title: "The Growing Community of Mixxx-based Projects"
 authors: Owen Williams
 tags: forks, ai, llm, community, ecosystem
 comments: no
-date: 2026-11-09 00:00:00
+status: draft
 
 Since 2001, Mixxx has stood as an outstanding digital DJ application that staunchly defends user freedom. From the very beginning, a core part of that freedom has been the ability for anyone to build, modify, and customize Mixxx themselves. This gives everyone complete freedom for personal creativity, unrestricted by corporate roadmaps and completely independent of the upstream project. All this is the very essence of our FOSS project.
 
