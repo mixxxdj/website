@@ -10,7 +10,7 @@ Markdown-Video @ git+https://github.com/Holzhaus/Python-Markdown-Video@98725ee09
 MarkupSafe==3.0.4
 pelican==4.9.1
 pelican-render-math==1.0.5
-Pygments==2.21.0
+Pygments==2.19.2
 python-dateutil==4.0.0
 pytz==2026.6
 PyYAML==5.3.1
