@@ -8,7 +8,7 @@ Markdown==3.11.4
 markdown-full-yaml-metadata @ git+https://github.com/Holzhaus/python-markdown-full-yaml-metadata@9af69835fa1ca154776a788666280a7019c6c636
 Markdown-Video @ git+https://github.com/Holzhaus/Python-Markdown-Video@98725ee09995fdeb05597d82defacaa7ceeca546
 MarkupSafe==3.0.4
-pelican==4.9.1
+pelican==4.12.0
 pelican-render-math==1.0.5
 Pygments==2.19.2
 python-dateutil==4.0.0
