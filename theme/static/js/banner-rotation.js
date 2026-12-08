@@ -19,7 +19,7 @@
             },
             {
                 type: "text",
-                main: "Version 2.5.6 available for download",
+                main: "New version 2.6 available for download",
                 subtitle: "latest stable release",
                 url: "https://mixxx.org/download/",
                 target: "_self"
