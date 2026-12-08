@@ -34,8 +34,8 @@
             {
                 type: "text",
                 main: "25ᵗʰ Anniversary Intergalactic DJ Contest",
-                subtitle: "Submit your video before November 4th",
-                url: "https://mixxx.org/news/2026-08-23-25_years_of_mixxx_dj_contest/",
+                subtitle: "vote for your favorite finalist from Dec 9 to 20",
+                url: "https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-final-voting/34647/2/",
                 target: "_blank"
             }
         ];
