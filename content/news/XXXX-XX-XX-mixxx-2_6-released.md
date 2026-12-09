@@ -50,8 +50,7 @@ In Mixxx 2.6, Stem files load like any other track. Mixxx handles analysis autom
 
 @Video(https://www.youtube.com/watch?v=yu5d2PH-awM)
 
-in the videos of some of the DJ Contest candidates you can see the use of Stems, see [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and [DJ Contest Final on our forum]
-((https://mixxx.discourse.group/t/link_will_be_created_on_9_december_17:45)
+in the videos of some of the DJ Contest candidates you can see the use of Stems, see [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and [DJ Contest Final on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-final-voting/34647/2)
 
 
 #### Library Improvements
@@ -68,11 +67,11 @@ Discover some of the new library features in the videos:
 
 Key Colors
 
-@Video(https://www.youtube.com/watch?v=y4wsAWDYQ4o)
+@Video(https://www.youtube.com/watch?v=AUBIIRUVYLc)
 
 New search possibilities
 
-@Video(https://www.youtube.com/watch?v=RFx-MO1MCxU)
+@Video(https://www.youtube.com/watch?v=eB2AXQefr1c)
 
 Overview Column
 
