@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # Pygments versions >= 2.20 are not yet supported by Pelican (see https://github.com/getpelican/pelican/pull/3446)
+      - dependency-name: "Pygments"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
