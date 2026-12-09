@@ -56,6 +56,14 @@ in the videos of some of the DJ Contest candidates you can see the use of Stems,
 
 #### Library Improvements
 
+The library got a lot of attention in this release:
+
+- Key color coding: the Key column can now be color-coded, with customizable palettes to match your workflow.
+- Overview column: a new column shows a small waveform for each track, giving you a quick visual reference for your music.
+- Search filters: search has become much more powerful. You can now filter by locked or constant BPM and specify more columns explicitly.
+- Library scanning: Scans now show a progress bar and a summary popup when complete.
+- Directory drag-and-drop: you can now drag and drop directories directly into the library.
+
 Discover some of the new library features in the videos:
 
 Key Colors
@@ -75,7 +83,14 @@ more library changes in the [2.6 changelog/library](https://github.com/mixxxdj/m
 
 #### Waveform and Visual Updates
 
-The waveform system received significant attention, watch the video and discover new Waveform-features:
+The waveform system received significant attention:
+
+- A new rendergraph library now powers waveform rendering, improving performance and consistency.
+- Minute markers appear on the horizontal waveform overview.
+- Slip waveform visualization is now available in Textured/High Details mode.
+- Markers on waveforms have improved appearance.
+- Scaling of scrolling waveforms is now unified across types.
+- The waveform preferences have been simplified and reorganized.
 
 @Video(https://www.youtube.com/watch?v=lty_G5DOTfQ)
 
@@ -84,7 +99,9 @@ more waveform changes and visual updates in the [2.6 changelog/Waveforms](https:
 
 #### New features and improvements.
 
-TL;DR
+- Hotcue improvements: You can now swap hotcues by dragging and dropping hotcue buttons in the skin.
+- Auto-DJ gained some quality-of-life updates.
+- Effects have been improved, with improved sound quality and usability.
 
 As the complete list of new features and improvements is very long, please check out the changelog.
 
