@@ -43,6 +43,11 @@ We adapted the example:
     .channel button[state='true'] {
       color: var(--accent-color-hover);
     }
+    .channel button.volume {
+      width: 110px;          /* fixed width */
+      text-align: center;
+      box-sizing: border-box;
+    }
     #output {
       font-family: monospace;
       white-space: pre-wrap;
@@ -65,14 +70,26 @@ We adapted the example:
     #output.c3_fx .c3 { filter: blur(2.5px); }
     #output.c4_fx .c4 { filter: blur(2.5px); }
 
-    #output.c1_vol_small .c1 { font-size: 0.7em; }
-    #output.c1_vol_large .c1 { font-size: 1.4em; }
-    #output.c2_vol_small .c2 { font-size: 0.7em; }
-    #output.c2_vol_large .c2 { font-size: 1.4em; }
-    #output.c3_vol_small .c3 { font-size: 0.7em; }
-    #output.c3_vol_large .c3 { font-size: 1.4em; }
-    #output.c4_vol_small .c4 { font-size: 0.7em; }
-    #output.c4_vol_large .c4 { font-size: 1.4em; }
+    /* volume states: tiny / small / normal / large / huge */
+    #output.c1_vol_tiny   .c1 { font-size: 0.5em; }
+    #output.c1_vol_small  .c1 { font-size: 0.75em; }
+    #output.c1_vol_large  .c1 { font-size: 1.3em; }
+    #output.c1_vol_huge   .c1 { font-size: 1.7em; }
+
+    #output.c2_vol_tiny   .c2 { font-size: 0.5em; }
+    #output.c2_vol_small  .c2 { font-size: 0.75em; }
+    #output.c2_vol_large  .c2 { font-size: 1.3em; }
+    #output.c2_vol_huge   .c2 { font-size: 1.7em; }
+
+    #output.c3_vol_tiny   .c3 { font-size: 0.5em; }
+    #output.c3_vol_small  .c3 { font-size: 0.75em; }
+    #output.c3_vol_large  .c3 { font-size: 1.3em; }
+    #output.c3_vol_huge   .c3 { font-size: 1.7em; }
+
+    #output.c4_vol_tiny   .c4 { font-size: 0.5em; }
+    #output.c4_vol_small  .c4 { font-size: 0.75em; }
+    #output.c4_vol_large  .c4 { font-size: 1.3em; }
+    #output.c4_vol_huge   .c4 { font-size: 1.7em; }
 
     #output span { transition: all 500ms ease; }
   </style>
@@ -117,24 +134,41 @@ We adapted the example:
 
     const canvas = document.getElementById('output');
 
+    // volume cycle order and labels
+    const VOL_STATES = ["tiny", "small", "normal", "large", "huge"];
+    const VOL_LABELS = {
+      tiny:   "Volume ‹‹",
+      small:  "Volume ‹",
+      normal: "Volume",
+      large:  "Volume ›",
+      huge:   "Volume ››"
+    };
+
+    // remove any volume class for a given channel
+    function clearVolumeClasses(channel) {
+      VOL_STATES.forEach(s => canvas.classList.remove(`c${channel}_vol_${s}`));
+    }
+
     document.querySelectorAll('div.channel button').forEach(
       b => b.addEventListener("click",
         function toggle() {
-          const state = this.getAttribute("state") !== "true";
-          const channel = this.parentElement.getAttribute("data-channel")
+          const channel = this.parentElement.getAttribute("data-channel");
 
           if (this.className === "volume") {
-            // cycle: normal → small → large → normal
             const cur = this.getAttribute("data-vol-state") || "normal";
-            const next = cur === "normal" ? "small" : cur === "small" ? "large" : "normal";
-            canvas.classList.remove(`c${channel}_vol_small`, `c${channel}_vol_large`);
-            if (next === "small") canvas.classList.add(`c${channel}_vol_small`);
-            if (next === "large") canvas.classList.add(`c${channel}_vol_large`);
+            const idx = VOL_STATES.indexOf(cur);
+            const next = VOL_STATES[(idx + 1) % VOL_STATES.length];
+
+            clearVolumeClasses(channel);
+            if (next !== "normal") {
+              canvas.classList.add(`c${channel}_vol_${next}`);
+            }
             this.setAttribute("data-vol-state", next);
-            this.textContent = next === "small" ? "Volume 🔉" : next === "large" ? "Volume 🔊" : "Volume";
+            this.textContent = VOL_LABELS[next];
             return;
           }
 
+          const state = this.getAttribute("state") !== "true";
           if (state) {
             canvas.classList.add(`c${channel}_${this.className}`);
           } else {
