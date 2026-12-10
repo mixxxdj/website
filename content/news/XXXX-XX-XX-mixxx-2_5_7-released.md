@@ -32,8 +32,7 @@ Allen & Heath Xone K3, Hercules DJControl Inpulse 500, Numark DJ2GO2 Touch, Numa
 
 #### 2.5.x in action
 
-Some DJ Contest candidates showed excellent use of version 2.5. You can see their videos on [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and on [DJ Contest Final on our forum]
-(https://mixxx.discourse.group/t/link_will_be_created_on_9_december_17:45)
+Some DJ Contest candidates showed excellent use of version 2.5. You can see their videos on [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and on [DJ Contest Final on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-final-voting/34647/2)
 
 
 #### Community
