@@ -22,6 +22,8 @@ Let's go back in time for a moment:
 With [Antoine's newspost about Adding Stem mixing support to Mixxx](https://mixxx.org/news/2024-08-26-stem-mixing/) and the announcement of Mixxx 2.6 Beta, about 18 months ago in [Mixxx 2.6 beta Released](https://mixxx.org/news/2025-05-11-mixxx-2_6_beta-released/), we demonstrated the use of Stems with an example that made use of text.
 In that example we visualized the use of 'Mute' and 'Effect' on a text example, at that time we called the use of Stems for a DJ a game-changer, that prediction was an understatement.
 
+[![Stem Text Example from 2.6 beta release]({static}/images/news/Mixxx_2_6_Release_Stem_Text_example.png)](https://mixxx.org/news/2025-05-11-mixxx-2_6_beta-released/)
+
 ##### Development trajectory of Stems in Mixxx
 
 The time between those newsposts could be easily described as a rollercoaster:
@@ -34,6 +36,8 @@ The time between those newsposts could be easily described as a rollercoaster:
 - Mixxx beta users reported issues, regressions etc.
 
 We took the time to combine all requests, development and above all: have the Stem-engine profoundly tested, double tested, triple tested ...
+
+[![Loading a Stem-container]({static}/images/news/Mixxx_2_6_Release_Stem_Load_to.png)]({static}/images/news/Mixxx_2_6_Release_Stem_Load_to.png)
 
 ##### Stem features in Mixxx 2.6
 
