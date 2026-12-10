@@ -21,8 +21,139 @@ Drop the bass out while keeping vocals and drums running. Layer effects on just 
 Let's go back in time for a moment:
 With [Antoine's newspost about Adding Stem mixing support to Mixxx](https://mixxx.org/news/2024-08-26-stem-mixing/) and the announcement of Mixxx 2.6 Beta, about 18 months ago in [Mixxx 2.6 beta Released](https://mixxx.org/news/2025-05-11-mixxx-2_6_beta-released/), we demonstrated the use of Stems with an example that made use of text.
 In that example we visualized the use of 'Mute' and 'Effect' on a text example, at that time we called the use of Stems for a DJ a game-changer, that prediction was an understatement.
+We adapted the example:
 
-[![Stem Text Example from 2.6 beta release]({static}/images/news/Mixxx_2_6_Release_Stem_Text_example.png)](https://mixxx.org/news/2025-05-11-mixxx-2_6_beta-released/)
+<div class="stemdemo">
+  <style>
+    .channel {
+      margin-bottom: 10px;
+    }
+    .stemdemo {
+      padding:1em;
+      border:1px #555 solid;
+      border-radius:8px;
+      margin: 1em;
+    }
+    .channel button {
+      margin-right: 10px;
+    }
+    .channel button:hover, .channel button:active {
+      border-color: unset;
+    }
+    .channel button[state='true'] {
+      color: var(--accent-color-hover);
+    }
+    #output {
+      font-family: monospace;
+      white-space: pre-wrap;
+      font-size: 28px;
+      background-color: black;
+      padding: 0.5em;
+    }
+    .c1 { color: #009E73; }
+    .c2 { color: #D55E00; }
+    .c3 { color: #CC79A7; }
+    .c4 { color: #56B4E9; }
+
+    #output.c1_mute .c1 { opacity: 0.2; }
+    #output.c2_mute .c2 { opacity: 0.2; }
+    #output.c3_mute .c3 { opacity: 0.2; }
+    #output.c4_mute .c4 { opacity: 0.2; }
+
+    #output.c1_fx .c1 { filter: blur(2.5px); }
+    #output.c2_fx .c2 { filter: blur(2.5px); }
+    #output.c3_fx .c3 { filter: blur(2.5px); }
+    #output.c4_fx .c4 { filter: blur(2.5px); }
+
+    #output.c1_vol_small .c1 { font-size: 0.7em; }
+    #output.c1_vol_large .c1 { font-size: 1.4em; }
+    #output.c2_vol_small .c2 { font-size: 0.7em; }
+    #output.c2_vol_large .c2 { font-size: 1.4em; }
+    #output.c3_vol_small .c3 { font-size: 0.7em; }
+    #output.c3_vol_large .c3 { font-size: 1.4em; }
+    #output.c4_vol_small .c4 { font-size: 0.7em; }
+    #output.c4_vol_large .c4 { font-size: 1.4em; }
+
+    #output span { transition: all 500ms ease; }
+  </style>
+
+  <div class="channel" data-channel="1">
+    <button class="mute">Mute</button>
+    <button class="volume" data-vol-state="normal">Volume</button>
+    <button class="fx">Effect</button>
+    Channel&nbsp;1&nbsp;Consonants&nbsp;+&nbsp;punctuation
+  </div>
+  <div class="channel" data-channel="2">
+    <button class="mute">Mute</button>
+    <button class="volume" data-vol-state="normal">Volume</button>
+    <button class="fx">Effect</button>
+    Channel&nbsp;2&nbsp;All&nbsp;'a'
+  </div>
+  <div class="channel" data-channel="3">
+    <button class="mute">Mute</button>
+    <button class="volume" data-vol-state="normal">Volume</button>
+    <button class="fx">Effect</button>
+    Channel&nbsp;3&nbsp;All&nbsp;'e'
+  </div>
+  <div class="channel" data-channel="4">
+    <button class="mute">Mute</button>
+    <button class="volume" data-vol-state="normal">Volume</button>
+    <button class="fx">Effect</button>
+    Channel&nbsp;4&nbsp;other&nbsp;vowels
+  </div>
+
+  <div id="output"></div>
+
+  <script>
+    const baseText = "Mixxx is proud to release version 2.6 with Stem support, we hope you'll all enjoy it.";
+
+    function getCharChannel(char) {
+      const lower = char.toLowerCase();
+      if (lower === 'a') return 2;
+      if (lower === 'e') return 3;
+      if (/[aeiou]/.test(lower)) return 4;
+      return 1;
+    }
+
+    const canvas = document.getElementById('output');
+
+    document.querySelectorAll('div.channel button').forEach(
+      b => b.addEventListener("click",
+        function toggle() {
+          const state = this.getAttribute("state") !== "true";
+          const channel = this.parentElement.getAttribute("data-channel")
+
+          if (this.className === "volume") {
+            // cycle: normal → small → large → normal
+            const cur = this.getAttribute("data-vol-state") || "normal";
+            const next = cur === "normal" ? "small" : cur === "small" ? "large" : "normal";
+            canvas.classList.remove(`c${channel}_vol_small`, `c${channel}_vol_large`);
+            if (next === "small") canvas.classList.add(`c${channel}_vol_small`);
+            if (next === "large") canvas.classList.add(`c${channel}_vol_large`);
+            this.setAttribute("data-vol-state", next);
+            this.textContent = next === "small" ? "Volume 🔉" : next === "large" ? "Volume 🔊" : "Volume";
+            return;
+          }
+
+          if (state) {
+            canvas.classList.add(`c${channel}_${this.className}`);
+          } else {
+            canvas.classList.remove(`c${channel}_${this.className}`);
+          }
+          this.setAttribute("state", state);
+        }
+      )
+    );
+
+    canvas.innerHTML = '';
+    for (let i = 0; i < baseText.length; i++) {
+      const char = baseText[i];
+      const channel = getCharChannel(char);
+
+      canvas.innerHTML += `<span class="c${channel}">${char}</span>`;
+    }
+  </script>
+</div>
 
 ##### Development trajectory of Stems in Mixxx
 
