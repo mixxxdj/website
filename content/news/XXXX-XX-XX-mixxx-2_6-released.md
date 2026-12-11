@@ -193,10 +193,10 @@ We adapted the example:
 
 The time between those newsposts could be easily described as a rollercoaster:
 
-- people started exploring the use of Stems
-- people started developing Stem-generators (tools to create Stem containers from an original track) based on different models and architecture
-- DJs developed their own tricks and workflow with Stems in their sets
-- Mixxx users asked for a lot of features regarding Stem-use
+- People started exploring the use of Stems.
+- People started developing Stem-generators (tools to create Stem containers from an original track) based on different models and architecture.
+- DJs developed their own tricks and workflow with Stems in their sets.
+- Mixxx users asked for a lot of features regarding Stem-use.
 - Mixxx contributors developed a lot of features regarding representation of Stems in waveform, controlling Stems, controlling effects etc.
 - Mixxx beta users reported issues, regressions etc.
 
@@ -210,16 +210,16 @@ Therefore we are very proud to present to our users the first official Mixxx rel
 
 In Mixxx 2.6, Stem files load like any other track. Mixxx handles analysis automatically, detecting the individual stem streams and preparing them for playback.
 
-- The engine has been extended to support multi-stream playback natively
+- The engine has been extended to support multi-stream playback natively.
 - The Rubberband stretcher engine (used for adapting the rate or key of the track) is extended with multithreaded processing keeping everything in sync.
 - Each deck now features controls for every stem in your track (mute, volume and quick effects).
-- The waveforms display stem information in an overlapping (all stems combined) or stacked mode (a separate mini waveform for each Stem)
+- The waveforms display stem information in an overlapping (all stems combined) or stacked mode (a separate mini waveform for each Stem).
 - Controller support for stems is growing too: a lot of Mixxx users were keen on adding Stem support to their favourite controllers. The new Stem controls are also available for custom mappings through the controller preferences, so you can set up your own hardware "Your Way".
 
 
 @Video(https://www.youtube.com/watch?v=yu5d2PH-awM)
 
-in the videos of some of the DJ Contest candidates you can see the use of Stems, see [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and [DJ Contest Final on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-final-voting/34647/2)
+in the videos of some of the DJ Contest candidates you can see the use of Stems, see [DJ Contest Round 1 on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-round-1-voting/34526/20) and [DJ Contest Final on our forum](https://mixxx.discourse.group/t/25-years-of-mixxx-intergalactic-dj-contest-final-voting/34647/2).
 
 
 #### Library Improvements
@@ -246,7 +246,7 @@ Overview Column
 
 @Video(https://www.youtube.com/watch?v=XrlwE3TjPA8)
 
-more library changes in the [2.6 changelog/library](https://github.com/mixxxdj/mixxx/blob/main/CHANGELOG.md#library)
+Check out more library changes in the [2.6 changelog/library](https://github.com/mixxxdj/mixxx/blob/main/CHANGELOG.md#library).
 
 
 #### Waveform and Visual Updates
@@ -262,7 +262,7 @@ The waveform system received significant attention:
 
 @Video(https://www.youtube.com/watch?v=lty_G5DOTfQ)
 
-more waveform changes and visual updates in the [2.6 changelog/Waveforms](https://github.com/mixxxdj/mixxx/blob/main/CHANGELOG.md#waveforms)
+More waveform changes and visual updates in the [2.6 changelog/Waveforms](https://github.com/mixxxdj/mixxx/blob/main/CHANGELOG.md#waveforms).
 
 
 #### New features and improvements.
@@ -280,7 +280,7 @@ As always, Mixxx is built by and for its community. This release represents coun
 
 Everybody can contribute to Mixxx. Did you find an error on the website, an incomplete subject in the manual, an error in translation?
 
-[Contribute](https://mixxx.org/get-involved/).
+Then please [Contribute](https://mixxx.org/get-involved/)!
 
 
 We've got a lot of attention during the last year regarding our 25th Anniversary celebration: [get your Mixxx T-Shirts](https://shop.mixxx.org/).
