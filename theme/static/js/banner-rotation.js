@@ -12,16 +12,16 @@
         const banners = [
             {
                 type: "text",
-                main: "DJ Your Way",
-                subtitle: "Free and open source DJ software for Windows, macOS, and Linux",
-                url: "/",
+                main: "New version 2.6 available for download",
+                subtitle: "latest stable release",
+                url: "https://mixxx.org/download/",
                 target: "_self"
             },
             {
                 type: "text",
-                main: "New version 2.6 available for download",
-                subtitle: "latest stable release",
-                url: "https://mixxx.org/download/",
+                main: "DJ Your Way",
+                subtitle: "Free and open source DJ software for Windows, macOS, and Linux",
+                url: "/",
                 target: "_self"
             },
             {
@@ -98,7 +98,7 @@
             document.querySelectorAll(".dot").forEach(function(dot, i) {
                 dot.classList.toggle("active", i === index);
             });
-            if (index === 0) {
+            if (index === 1) {
                 socialIcons.classList.remove("hidden");
                 socialIcons.style.display = "flex";
             } else {
