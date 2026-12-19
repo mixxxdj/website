@@ -2,7 +2,7 @@ title: Mixxx 2.5.7 Released
 authors: Evelynne Veys
 tags: 2.5.7, release announcement
 comments: yes
-status: draft
+date: 2026-12-19 22:52:12
 
 #### Mixxx 2.5.7: Closing the 2.5 series
 
