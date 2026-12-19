@@ -3,9 +3,9 @@ title: Download
 template: pages/download
 versions:
   stable:
-    name: 2.5.6
-    release_announcement: /news/2026-03-27-mixxx-2_5_6-released/
-    download_manifest: https://downloads.mixxx.org/releases/2.5.6/manifest.json
+    name: 2.5.7
+    release_announcement: /news/2026-12-19-mixxx-2_5_7-released/
+    download_manifest: https://downloads.mixxx.org/releases/2.5.7/manifest.json
     downloads:
       - slug: windows
         os: Windows 10 build 1809 or later
@@ -77,7 +77,7 @@ versions:
 
               git clone -b 2.5 https://github.com/mixxxdj/mixxx.git
 
-          The 2.5.6 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) with `2.5.6`.
+          The 2.5.7 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.5.7) with `2.5.7`.
 
           Compilation instructions are available for [Windows](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Windows), [macOS](https://github.com/mixxxdj/mixxx/wiki/Compiling-on-macOS), and [Linux](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Linux).
         packages:
@@ -85,8 +85,8 @@ versions:
           name: 2.5 branch
           file_url: https://github.com/mixxxdj/mixxx/archive/2.5.zip
         - slug: source
-          name: 2.5.6 release
-          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.6.tar.gz
+          name: 2.5.7 release
+          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.7.tar.gz
   beta:
     name: 2.6-beta
     release_announcement: /news/2025-05-11-mixxx-2_6_beta-released
