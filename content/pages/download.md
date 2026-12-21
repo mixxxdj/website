@@ -4,7 +4,7 @@ template: pages/download
 versions:
   stable:
     name: 2.6.0
-    release_announcement: /news/2026-12-21-mixxx-2_6_0-released/
+    release_announcement: /news/2026-12-21-mixxx-2_6-released/
     download_manifest: https://downloads.mixxx.org/releases/2.6.0/manifest.json
     downloads:
       - slug: windows
