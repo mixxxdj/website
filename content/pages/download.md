@@ -3,15 +3,17 @@ title: Download
 template: pages/download
 versions:
   stable:
-    name: 2.5.7
-    release_announcement: /news/2026-12-19-mixxx-2_5_7-released/
-    download_manifest: https://downloads.mixxx.org/releases/2.5.7/manifest.json
+    name: 2.6.0
+    release_announcement: /news/2026-12-21-mixxx-2_6_0-released/
+    download_manifest: https://downloads.mixxx.org/releases/2.6.0/manifest.json
     downloads:
       - slug: windows
         os: Windows 10 build 1809 or later
         packages:
           - slug: win64
-            name: 64-Bit
+            name: X64
+          - slug: winarm
+            name: ARM64
       - slug: macos
         os: macOS 11 or later
         packages:
@@ -20,7 +22,7 @@ versions:
         - slug: macosarm
           name: ARM
       - slug: ubuntu
-        os: Ubuntu 22.04 "Jammy Jellyfish" or later
+        os: Ubuntu 24.04 "Noble Numbat" or later
         text: |
           We provide a [PPA on Launchpad](https://launchpad.net/~mixxx/+archive/mixxx) to make installing install the latest stable version of Mixxx as easy as possible.
           Open a terminal, and enter:
@@ -73,91 +75,20 @@ versions:
         text: |
           The Mixxx source code is published under the GNU General Public License (GPL) v2 or later. Please check the `LICENSE` file in our source tree for complete licensing information.
 
-          Download the latest code from Mixxx's `2.5` branch on [GitHub](https://github.com/mixxxdj/mixxx/tree/2.5) by opening a terminal and running:
+          Download the latest code from Mixxx's `2.6` branch on [GitHub](https://github.com/mixxxdj/mixxx/tree/2.6) by opening a terminal and running:
 
               git clone -b 2.5 https://github.com/mixxxdj/mixxx.git
 
-          The 2.5.7 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.5.7) with `2.5.7`.
+          The 2.6.0 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.6.0) with `2.6.0`.
 
           Compilation instructions are available for [Windows](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Windows), [macOS](https://github.com/mixxxdj/mixxx/wiki/Compiling-on-macOS), and [Linux](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Linux).
         packages:
         - slug: source
-          name: 2.5 branch
-          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.zip
-        - slug: source
-          name: 2.5.7 release
-          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.7.tar.gz
-  beta:
-    name: 2.6-beta
-    release_announcement: /news/2025-05-11-mixxx-2_6_beta-released
-    title: Mixxx 2.6 (Beta snapshots)
-    text: |
-      A great way to contribute to Mixxx is testing the upcoming version before it is being released.
-      The Mixxx team relies on a significant number of users switching to the beta version and using it at home.
-      This is the only way to find bugs in time before a release that may have slipped through the initial review process or affect rare use cases.
-
-      **Beta snapshots are not intended for live use!** Expect crashes and make sure to back up your Mixxx settings and library before upgrading as explained in the [Testing wiki page](https://github.com/mixxxdj/mixxx/wiki/Testing).
-    download_manifest: https://downloads.mixxx.org/snapshots/2.6/manifest.json
-    downloads:
-      - slug: windows
-        os: Windows 10 build 1809 or later
-        packages:
-          - slug: win64
-            name: x64
-          - slug: winarm
-            name: ARM64
-      - slug: macos
-        os: macOS 11 or later
-        packages:
-        - slug: macosintel
-          name: Intel
-        - slug: macosarm
-          name: ARM
-      - slug: ubuntu
-        os: Ubuntu 24.04 "Noble Numbat" or later
-        text: |
-          We provide a [PPA on Launchpad](https://launchpad.net/~mixxx/+archive/ubuntu/mixxxbetas) to make installing the latest development snapshot of Mixxx as easy as possible.
-          Open a terminal, and enter:
-
-              $ sudo add-apt-repository ppa:mixxx/mixxxbetas
-              $ sudo apt update
-              $ sudo apt install mixxx
-
-          Using the PPA ensures that new package versions will be installed automatically with `apt`. Otherwise, you can [download individual packages](https://launchpad.net/~mixxx/+archive/ubuntu/mixxxbetas/+packages) and install them manually.
-      - slug: flatpak
-        os: Flatpak (any Linux distribution)
-        text: |
-          The beta version of Mixxx is available for all Linux distributions as a Flatpak from the official Mixxx Flatpak repository.
-          Add the repository by running:
-
-              flatpak remote-add --if-not-exists mixxx https://downloads.mixxx.org/flatpak/repo.flatpakrepo
-
-          Then, install the beta version Flatpak like this:
-
-              flatpak install mixxx org.mixxx.Mixxx//beta
-
-          To run the beta version Flatpak:
-
-              flatpak run org.mixxx.Mixxx//beta
-
-          **Note:** When migrating from a distribution package or Mixxx built from source code, Mixxx Flatpak will not automatically recover your previous settings and database. Please refer to the [instructions in the manual](https://manual.mixxx.org/latest/chapters/advanced_topics#migrate-your-mixxx-library-and-settings-to-flatpak).
-
-          If you encounter issues with file or device permissions, please refer to the [Issues section of the main Mixxx repository](https://github.com/mixxxdj/mixxx/issues) first.
-      - slug: source
-        name: Source Code
-        icon: terminal.svg
-        text: |
-          The Mixxx source code is published under the GNU General Public License (GPL) v2 or later. Please check the `LICENSE` file in our source tree for complete licensing information.
-
-          Download the beta code from Mixxx's `2.6` branch on [GitHub](https://github.com/mixxxdj/mixxx/tree/2.6) by opening a terminal and running:
-
-              git clone -b 2.6 https://github.com/mixxxdj/mixxx.git
-
-          Compilation instructions are available for [Windows](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Windows), [macOS](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-macOS), and [Linux](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Linux).
-        packages:
-        - slug: source
           name: 2.6 branch
           file_url: https://github.com/mixxxdj/mixxx/archive/2.6.zip
+        - slug: source
+          name: 2.6.0 release
+          file_url: https://github.com/mixxxdj/mixxx/archive/2.6.0.tar.gz
   testing:
     name: 2.7-alpha
     title: Mixxx 2.7 (Development snapshots)
@@ -172,7 +103,9 @@ versions:
         os: Windows 10 (1809 or later)
         packages:
           - slug: win64
-            name: 64-Bit
+            name: X64
+          - slug: winarm
+            name: ARM64
       - slug: macos
         os: macOS 11 or later
         packages:
@@ -239,9 +172,9 @@ versions:
           name: main branch
           file_url: https://github.com/mixxxdj/mixxx/archive/main.zip
   previous:
-    name: 2.4.2
-    release_announcement: /news/2024-11-27-mixxx-2-4-2-released/
-    download_manifest: https://downloads.mixxx.org/releases/2.4.2/manifest.json
+    name: 2.5.7
+    release_announcement: /news/2026-12-19-mixxx-2_5_7-released/
+    download_manifest: https://downloads.mixxx.org/releases/2.5.7/manifest.json
     downloads:
       - slug: windows
         os: Windows 7 or later
@@ -256,7 +189,7 @@ versions:
         - slug: macosintel
           name: Intel
       - slug: ubuntu
-        os: Ubuntu 20.04 "Focal Fossa" or later
+        os: Ubuntu 22.04 "Jammy Jellyfish"
         text: |
           We provide a [PPA on Launchpad](https://launchpad.net/~mixxx/+archive/mixxx) to make installing install the latest stable version of Mixxx as easy as possible.
           Open a terminal, and enter:
@@ -291,18 +224,18 @@ versions:
         text: |
           The Mixxx source code is published under the GNU General Public License (GPL) v2 or later. Please check the `LICENSE` file in our source tree for complete licensing information.
 
-          Download the latest code from Mixxx's `2.4` branch on [GitHub](https://github.com/mixxxdj/mixxx/tree/2.4) by opening a terminal and running:
+          Download the latest code from Mixxx's `2.5` branch on [GitHub](https://github.com/mixxxdj/mixxx/tree/2.5) by opening a terminal and running:
 
-              git clone -b 2.4 https://github.com/mixxxdj/mixxx.git
+              git clone -b 2.5 https://github.com/mixxxdj/mixxx.git
 
-          The 2.4.2 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.4.2) with `2.4.2`.
+          The 2.5.7 release has been [tagged](https://github.com/mixxxdj/mixxx/releases/tag/2.5.7) with `2.5.7`.
 
           Compilation instructions are available for [Windows](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Windows), [macOS](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-macOS), and [Linux](https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Linux).
         packages:
         - slug: source
-          name: 2.4 branch
-          file_url: https://github.com/mixxxdj/mixxx/archive/2.4.zip
+          name: 2.5 branch
+          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.zip
         - slug: source
-          name: 2.4.2 release
-          file_url: https://github.com/mixxxdj/mixxx/archive/2.4.2.tar.gz
+          name: 2.5.7 release
+          file_url: https://github.com/mixxxdj/mixxx/archive/2.5.7.tar.gz
 ...
