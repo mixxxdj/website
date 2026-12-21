@@ -189,7 +189,7 @@ versions:
         - slug: macosintel
           name: Intel
       - slug: ubuntu
-        os: Ubuntu 22.04 "Jammy Jellyfish" or later
+        os: Ubuntu 22.04 "Jammy Jellyfish"
         text: |
           We provide a [PPA on Launchpad](https://launchpad.net/~mixxx/+archive/mixxx) to make installing install the latest stable version of Mixxx as easy as possible.
           Open a terminal, and enter:
