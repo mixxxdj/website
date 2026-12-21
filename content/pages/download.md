@@ -11,7 +11,9 @@ versions:
         os: Windows 10 build 1809 or later
         packages:
           - slug: win64
-            name: 64-Bit
+            name: X64
+          - slug: winarm
+            name: ARM64
       - slug: macos
         os: macOS 11 or later
         packages:
@@ -101,7 +103,9 @@ versions:
         os: Windows 10 (1809 or later)
         packages:
           - slug: win64
-            name: 64-Bit
+            name: X64
+          - slug: winarm
+            name: ARM64
       - slug: macos
         os: macOS 11 or later
         packages:
