@@ -2,7 +2,7 @@ title: Mixxx 2.6.0 Released
 authors: Evelynne Veys
 tags: 2.6, release announcement
 comments: yes
-status: draft
+date: 2026-12-21 15:35:27
 
 #### Mixxx 2.6.0: A new stable version containing Stems, Library upgrades and much more.
 
