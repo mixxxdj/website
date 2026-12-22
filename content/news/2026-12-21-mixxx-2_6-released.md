@@ -1,12 +1,12 @@
-title: Mixxx 2.6.0 Released
+title: Mixxx 2.6 Released
 authors: Evelynne Veys
 tags: 2.6, release announcement
 comments: yes
 date: 2026-12-21 15:35:27
 
-#### Mixxx 2.6.0: A new stable version containing Stems, Library upgrades and much more.
+#### Mixxx 2.6: A new stable version containing Stems, Library upgrades and much more.
 
-We're excited to announce Mixxx 2.6.0!
+We're excited to announce Mixxx 2.6!
 This release finally brings Stem-file support to Mixxx, along with a substantial set of library improvements, waveform enhancements and workflow refinements that will benefit every DJ, music lover and sound enthusiast, whether you're working with Stems or not.
 
 *(Update: Mixxx 2.6.1 is now available with a fix for a library search/playlist switching regression in 2.6.0.)*
@@ -291,6 +291,6 @@ Download [Mixxx 2.6](https://mixxx.org/download/) and spread the word about Mixx
 
 If you encounter any issues, please report them on our GitHub issue tracker. If you created something amazing with stems or just have a great mix to share: we'd love to hear (and see) about it.
 
-#### 2.6.0 Changelog
+#### 2.6 Changelog
 
 The complete changelog can be found [here](https://github.com/mixxxdj/mixxx/blob/main/CHANGELOG.md).
