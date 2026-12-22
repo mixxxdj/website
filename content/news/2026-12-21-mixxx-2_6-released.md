@@ -9,6 +9,8 @@ date: 2026-12-21 15:35:27
 We're excited to announce Mixxx 2.6.0!
 This release finally brings Stem-file support to Mixxx, along with a substantial set of library improvements, waveform enhancements and workflow refinements that will benefit every DJ, music lover and sound enthusiast, whether you're working with Stems or not.
 
+*(Update: Mixxx 2.6.1 is now available with a fix for a library search/playlist switching regression in 2.6.0.)*
+
 ##### What are Stems?
 
 For those who need a small recap:
