@@ -86,7 +86,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 * [Beyerdynamic DJ 300 PRO X headphones](https://global.beyerdynamic.com/p/dj-300-pro-x)
 * Final: 3ʳᵈ, Round 1: 3ʳᵈ
-* Der Himmelsmechaniker, aka Mark Booth is a 42 years old DJ from Edinburgh, UK. He started DJing 19 years ago in Cambridge, UK at metal and goth nights and describes his style as morbid.
+* Der Himmelsmechaniker, aka Mark Booth is a 42-year-old DJ from Edinburgh, UK. He started DJing 19 years ago in Cambridge, UK at metal and goth nights and describes his style as morbid.
 * Final Video: Intergalactic Birthday
 @Video(https://www.youtube.com/watch?v=krVc9fGMvmc)
 * Round 1 Video: 25 and Still Alive
