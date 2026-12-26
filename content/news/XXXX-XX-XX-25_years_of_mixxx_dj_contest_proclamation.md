@@ -108,7 +108,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 * [Adam Audio H 200 Headphones](https://www.adam-audio.com/en/headphones/h200/)
 * Final: 6ᵗʰ
-* El Generador d'Envolupant, aka Omar Macias is a 47 years old DJ from Els Pallaresos, Catalonia. He started more than 20 years ago DJing and describes his style as FreeTechno, El Generador d'Envolupant uses only music with Creative Commons licences.
+* El Generador d'Envolupant, aka Omar Macias is a 47-year-old DJ from Els Pallaresos, Catalonia. More than 20 years ago he started DJing and describes his style as FreeTechno. He uses only music with Creative Commons licences.
 * Final Video: To the limit
 @Video(https://www.youtube.com/watch?v=72smaFMBrqQ)
 * Round 1 Video: 25 mixxxes more
