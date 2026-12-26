@@ -149,7 +149,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 #### DJ DJ Ducky (USA)
 
-* DJ Ducky aka hans castorp aka antero alli, aka Jameson Orvis is a 27 years old DJ from Brooklyn, USA and describes his style as Hell Botanica.
+* DJ Ducky aka hans castorp aka antero alli, aka Jameson Orvis is 27 years old and from Brooklyn, USA and describes his style as Hell Botanica.
 * Round 1 Video: Intergalactic DJ Contest Submission
 @Video(https://www.youtube.com/watch?v=epQagDRiTr8)
 
