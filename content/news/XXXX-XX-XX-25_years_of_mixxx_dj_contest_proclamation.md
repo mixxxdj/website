@@ -143,7 +143,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 #### DJ Tommy Tranquilo (Belgium)
 
-* Tommy Tranquilo, aka Tommy Serrien is a 48 years old DJ from Antwerp, Belgium. He started 28 years ago DJing and describes his style as "funky shit".
+* Tommy Tranquilo, aka Tommy Serrien is 48 years old and from Antwerp, Belgium. He started DJing 28 years ago and describes his style as "funky shit".
 * Round 1 Video: Some of my old and new favorites mashed together
 @Video(https://www.youtube.com/watch?v=ya-NO5wv3as)
 
