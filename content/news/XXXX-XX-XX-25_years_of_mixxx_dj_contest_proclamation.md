@@ -137,7 +137,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 #### DJ Vespadj (Italy)
 
-* Vespadj, aka Gianluca Vespignani is a 43 years old DJ from Faenza, Italy. He started 27 ago DJing and describes his style as general and also Dance Progressive.
+* Vespadj, aka Gianluca Vespignani is a 43-year-old DJ from Faenza, Italy. He started 27 ago DJing and describes his style as general and also Dance Progressive.
 * Round 1 Video: Happy 25ᵗʰ Anniversary Mixxx
 @Video(https://www.youtube.com/watch?v=RtkGhJMPA7w)
 
