@@ -53,7 +53,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 * [Reloop Ready DJ Controller](https://www.reloop.com/reloop-ready)
 * Final: 1ˢᵗ
-* Pretski, aka Patrick Taels is a 64 year DJ from Belgium. He started 47 ago DJing and describes his style as allrounder, with a personal preference for Rock / Indie Rock / Hip Hop / House and Tech House.
+* Pretski, aka Patrick Taels is a 64-year-old DJ from Belgium. He started DJing 47 years ago and describes his style as allrounder, with a personal preference for Rock / Indie Rock / Hip Hop / House and Tech House.
 * Final Video: My Mixxx DJ Set for the Intergalactic DJ Contest Finals
 @Video(https://www.youtube.com/watch?v=7jttoGRtazc)
 * Round 1 Video: Set for the Intergalactic DJ Contest
