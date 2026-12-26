@@ -97,7 +97,7 @@ If finalists finished tied, the points earned in the first round will be counted
 
 * [Beyerdynamic DJ 300 PRO X headphones](https://global.beyerdynamic.com/p/dj-300-pro-x)
 * Final: 3ʳᵈ, Round 1: 12ᵗʰ
-* Addicted to DJing, classically trained guitarist, love EDM (specifically drum & bass) and also jazz, classical and old school hip-hop.
+* Addicted to DJing, classically trained guitarist, loves EDM (specifically drum & bass) and also jazz, classical and old school hip-hop.
 * Final Video: Happy Mixxx 25ᵗʰ Anniversary
 @Video(https://www.youtube.com/watch?v=psSbBbjBviM)
 * Round 1 Video: Mixxx Get Lit!
