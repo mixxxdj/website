@@ -40,9 +40,9 @@ Besides unlimited fame and honor and a free download[^1] of the [freshly release
 
 ### Procedure
 
-All finalists were asked to indicate their preferred order for the prizes, the prizes are awarded based on the results achieved. The following procedure is applied: each person receives the prize that ranks highest in their personal preference list and has not yet been claimed by a higher-ranked candidate.
+All finalists were asked to indicate their preferred order for the prizes, the prizes are awarded based on the results achieved. The following procedure was applied: each person will receive the prize that they ranked highest in their personal preference list and which has not already been claimed by a higher-ranked candidate.
 
-If finalists finished tied, the points earned in the first round will be counted. If this doesn't lead to a clearer ranking, the order in which the candidates submitted their first video is taken into account (ie their numbering in the first round).
+If finalists finished tied, the points earned in the first round were used as a tie breaker. If this didn't lead to a clearer ranking, the order in which the candidates submitted their first video was taken into account (ie their numbering in the first round).
 
 
 ## Proclamation
