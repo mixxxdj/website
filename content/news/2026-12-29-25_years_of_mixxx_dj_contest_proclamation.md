@@ -1,8 +1,8 @@
 title: 25 Years of Mixxx Intergalactic DJ Contest Proclamation
 authors: Evelynne Veys
 tags: 25 years of Mixxx, Intergalactic DJ Contest, Final, Proclamation
-status: draft
 comments: yes
+date: 2026-12-29 10:58:43
 
 
 ## The DJ Contest was fun
